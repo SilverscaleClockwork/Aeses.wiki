@@ -9,7 +9,7 @@ All of the commands assume that your terminal is inside the project directory. (
 4. On the application page go to OAuth2/URL Generator create a link with scope bot and admin permission. (Is easiest that way.)
 
 # Which permissions the bot requires
-Here a list of permissions the bot needs. (Future updates might require more permissions)
+Here a list of permissions the bot needs, which helps if you don't want to give the bot admin. (Future updates might require more permissions)
 - `Send Messages` is required to respond to commands!
 - `Read Messages` is to detect commands!
 - `Ban Members` is required for the `!ban` command.
