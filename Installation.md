@@ -15,6 +15,8 @@ Here a list of permissions the bot needs. (Future updates might require more per
 - `Ban Members` is required for the `!ban` command.
 - `Kick Members` is required for the `!kick` command.
 - `Manage Channels` is required for the `!nsfw` command.
+- `Change Nickname` is required for certain filters.
+- `Delete Messages` is required for certain filters.
 
 # Install via Docker
 1. Make sure docker and docker-compose is installed.
