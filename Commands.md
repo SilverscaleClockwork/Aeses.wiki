@@ -16,3 +16,15 @@ This commands do not warn the member that is affected.
 # Fun
 - `!pokemon [pokemon name]`: shows info about random or specific pokemon.
 - `!booru [tags]`: this command displays a random safebooru post.
+
+# Emotes
+All emote commands have the same syntax so i will just give one example and list the available ones up.
+
+Usage Example: `!hug [reason]`
+
+Available ones are:
+- `!hug`
+- `!cry`
+- `!smug`
+- `!smile`
+- `!pat`
