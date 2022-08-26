@@ -19,6 +19,7 @@ Here a list of permissions the bot needs, which helps if you don't want to give 
 - `Delete Messages` is required for certain filters.
 
 # Install via Docker
+*only use releases or checked commits*
 1. Make sure docker and docker-compose is installed.
 2. Create an .env file and put your token in there like this.
 ```env

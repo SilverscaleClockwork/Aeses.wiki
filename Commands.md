@@ -9,9 +9,10 @@
 
 # Moderation
 This commands do not warn the member that is affected.
-- `!kick <member> <reason>`: this a command that is made for kicking members.
-- `!ban <member> <reason>`: this command is made for banning members.
-- `!nsfw [boolean]`: toggles the not safe for work flag of a channel.
+- `!kick <member> <reason>`: this a command that is made for kicking members. (only available with `!` prefix)
+- `!ban <member> <reason>`: this command is made for banning members. (only available with `!` prefix)
+- `!nsfw [boolean]`: toggles the not safe for work flag of a channel. (only available with `!` prefix)
+- `!slowdown <seconds>`: is there for fast editing of the slowdown settings.
 
 # Fun
 - `!pokemon [pokemon name]`: shows info about random or specific pokemon.
