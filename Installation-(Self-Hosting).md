@@ -2,6 +2,12 @@ This page will describe the full installation process.
 
 All of the commands assume that your terminal is inside the project directory. (Either from release or clone)
 
+# Enviroment Variables
+- `DISCORD_TOKEN`: the token the bot uses to login into discord.
+- `DEBUG`: Recommended for development, doesn't create a sqlite file. (always Blank, few extra outputs)
+- `DATABASE_ENGINE`: specifies what sqlalchemy engine should be used. (postgress recommended, others have to be installed.)
+- `DATABASE_URL`: the path or url the database is stored at. (default is at /data.db)
+
 # Needed things before installing the Bot
 1. You need a discord account.
 2. You need to register a discord application on the [discord developer page][discord-developer].
